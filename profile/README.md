@@ -6,10 +6,10 @@ Projets web, extensions VS Code, qualité CSS, analytics et portfolios — sous 
 
 ### Sites et portfolios
 
-[![Html.Portfolio](https://img.shields.io/badge/Html.Portfolio-E34F26?style=for-the-badge&logo=html5&logoColor=white)](https://github.com/venantvr-web/Html.Portfolio) <sup>privé</sup>
+[![html.Portfolio](https://img.shields.io/badge/html.Portfolio-E34F26?style=for-the-badge&logo=html5&logoColor=white)](https://github.com/venantvr-web/html.Portfolio) <sup>privé</sup>
 *HTML / Bootstrap* — Portfolio statique PWA : service worker, données structurées Schema.org (JSON-LD), microdata, design responsive.
 
-[![VueJS.Portfolio](https://img.shields.io/badge/VueJS.Portfolio-42b883?style=for-the-badge&logo=vuedotjs&logoColor=white)](https://github.com/venantvr-web/VueJS.Portfolio) <sup>privé</sup>
+[![vuejs.Portfolio](https://img.shields.io/badge/vuejs.Portfolio-42b883?style=for-the-badge&logo=vuedotjs&logoColor=white)](https://github.com/venantvr-web/vuejs.Portfolio) <sup>privé</sup>
 *Vue 2 / Bootstrap* — Portfolio SPA avec Vue.js : composants réactifs, PWA, contenu enrichi Schema.org.
 
 [![NodeJS.Portfolio](https://img.shields.io/badge/NodeJS.Portfolio-42b883?style=for-the-badge&logo=vuedotjs&logoColor=white)](https://github.com/venantvr-web/NodeJS.Portfolio) <sup>privé</sup>
@@ -48,7 +48,7 @@ Projets web, extensions VS Code, qualité CSS, analytics et portfolios — sous 
 
 ### Messaging
 
-[![nodejs.telegram.aggregator](https://img.shields.io/badge/nodejs.telegram.aggregator-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)](https://github.com/venantvr-web/nodejs.telegram.aggregator) <sup>privé</sup>
+[![NodeJS.Telegram.Aggregator](https://img.shields.io/badge/NodeJS.Telegram.Aggregator-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)](https://github.com/venantvr-web/NodeJS.Telegram.Aggregator) <sup>privé</sup>
 *Node / TDLib* — Agrégateur de messages Telegram : client TDLib, filtrage par règles YAML, serveur WebSocket temps réel, gestion de sessions.
 
 ## Stack
